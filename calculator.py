@@ -1,4 +1,3 @@
-
 def calculator():
     print("===== CalcS Calculator =====")
     print("1. Addition (+)")
@@ -34,7 +33,7 @@ def calculator():
                     print("Cannot divide by zero!")
                     continue
                 result = num1 / num2
-            elif choice == "5":
+            else:
                 if int(num2) == 0:
                     print("Cannot use modulus by zero!")
                     continue
@@ -46,4 +45,5 @@ def calculator():
             print("Please enter valid numbers!")
 
 
-calculator()
+if __name__ == "__main__":
+    calculator()
