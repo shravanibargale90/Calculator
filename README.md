@@ -1,37 +1,80 @@
-# CalcS — by Shravani
+# CalcS – Smart Calculator
 
-A simple arithmetic calculator with a dark theme, calculation history, and keyboard support.
+**CalcS** is a simple and modern calculator designed with a clean interface and smooth functionality. It supports basic mathematical operations and provides a user-friendly experience.
 
-## Technologies
+## ✨ Features
 
-- Python
+- Addition, Subtraction, Multiplication and Division
+- Modulus operation
+- Percentage calculation
+- Positive and Negative number support
+- Clear and Delete functionality
+- Calculation History
+- Keyboard Support
+- Error handling for division by zero
+- Responsive user interface
+
+## 🛠️ Technologies Used
+
 - HTML
 - CSS
 - JavaScript
-- GitHub Pages
+- Python
 
-## Run the website
+## 📁 Project Structure
 
-Open `index.html` in your browser.
+```text
+CalcS/
+│
+├── index.html
+├── style.css
+├── script.js
+├── calculator.py
+└── README.md
+```
 
-## Run the Python console calculator
+## 🚀 Run the Project
+
+### Run the Web Calculator
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Start calculating!
+
+### Run the Python Calculator
+
+1. Make sure Python is installed.
+2. Open a terminal in the project folder.
+3. Run:
 
 ```bash
 python calculator.py
 ```
 
-## Deploy on GitHub Pages
+## 🌐 GitHub Pages Deployment
 
-1. Create a GitHub repository named `CalcS`.
-2. Upload `index.html`, `style.css`, `script.js`, `calculator.py`, and `README.md`.
-3. Open the repository's **Settings**.
-4. Select **Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`.
-7. Save and wait for GitHub Pages to publish.
+This project can be hosted for free using GitHub Pages.
 
-Your website will be available at:
+1. Upload all project files to your GitHub repository.
+2. Open **Settings**.
+3. Select **Pages**.
+4. Under Build and Deployment, select **Deploy from a branch**.
+5. Choose the `main` branch and `/ (root)` folder.
+6. Click **Save**.
 
-`https://YOUR-USERNAME.github.io/CalcS/`
+Your calculator will be available at:
 
-GitHub Pages runs the HTML, CSS, and JavaScript website. The Python file is a separate console version and does not run on GitHub Pages.
+`https://shravanibargale90.github.io/CalcS/`
+
+## 👩‍💻 Developer
+
+**Created by Shravani**
+
+## 📜 License
+
+This project is open-source and available for learning and personal use.
+
+---
+
+⭐ If you like CalcS, consider giving this repository a star!
